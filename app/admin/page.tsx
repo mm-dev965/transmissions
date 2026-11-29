@@ -314,7 +314,7 @@ export default function GeneralAdminMasterPanel() {
       <div className="max-w-7xl mx-auto mb-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-neutral-800 pb-5">
         <div>
           <span className="text-[10px] uppercase font-bold text-amber-400 tracking-wider">Trans Missions Master Panel</span>
-          <h1 className="text-2xl sm:text-3xl font-extrabold mt-1">لوحة تحكم الموقع وإدارة الطلبات العامة</h1>
+          <h2 className="text-2xl sm:text-3xl font-extrabold mt-1">لوحة تحكم الموقع وإدارة الطلبات العامة</h2>
         </div>
         <div className="flex items-center gap-3">
           <button onClick={() => router.push('/')} className="px-4 py-2.5 rounded-xl bg-neutral-800 hover:bg-neutral-700 text-neutral-200 border border-neutral-700 text-xs font-bold transition cursor-pointer">
