@@ -25,7 +25,7 @@ export default function Home() {
   const [isMessageSent, setIsMessageSent] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const [selectedService, setSelectedService] = useState<{ title: string; desc: string; details: string[]; actionText?: string } | null>(null);
+  const [selectedService, setSelectedService] = useState<{ title: string; desc: string; details: string[]; actionText?: string; linkHref?: string; linkText?: string } | null>(null);
 
   useEffect(() => {
     const savedLang = localStorage.getItem('app_lang') as 'ar' | 'en';
@@ -117,9 +117,10 @@ export default function Home() {
 
       s1Title: "تأسيس الشركات وتخليص المعاملات",
       s1Desc: "تأسيس شركات بقطر وتخليص كافة المعاملات الحكومية وبدء الأعمال التجارية وإنهاء الأوراق الرسمية بكفاءة عالية.",
-      s1Details: [
+   s1Details: [
         "تأسيس الشركات في قطر وإنهاء كافة إجراءات وزارة التجارة والصناعة.",
         "إصدار السجل التجاري ورخص البلدية والموافقات الرسمية.",
+        "عرض التأسيس: نمنحك موقعاً إلكترونياً احترافياً عند طلب الحصول على رخصة تجارية.",
         "التقديم الإلكتروني على كافة المعاملات الحكومية."
       ],
 
@@ -130,14 +131,15 @@ export default function Home() {
         "مقبولة لدى كافة السفارات والوزارات والجهات القضائية في قطر.",
         "توثيق وختم المستندات الرسمية بدقة وسرعة."
       ],
-
       s3Title: "دعم تكنولوجيا المعلومات",
       s3Desc: "توفير حلول ودعم تكنولوجيا المعلومات وتجهيز البنية التحتية التقنية للمكاتب والشركات.",
-      s3Details: [
+s3Details: [
+        "صيانة برمجيات وتصميم صفحات المواقع الإلكترونية الاحترافية للشركات.",
         "تجهيز البنية التحتية للشبكات وأجهزة الكمبيوتر واللابتوب.",
         "توريد إكسسوارات وأنظمة حماية الشركات.",
         "دعم فني متكامل وصيانة دورية."
       ],
+      webOfferBtn: "اكتشف صفحة تصميم المواقع وعرض التأسيس",
 
       s4Title: "خدمات التجارة",
       s4Desc: "خدمات تجارية متكاملة وتوريد بعض السلع المختارة بعناية في السوق القطري.",
@@ -246,9 +248,10 @@ export default function Home() {
 
       s1Title: "Company Formation & Transaction Clearance",
       s1Desc: "Company formation in Qatar, clearing government transactions, and finalizing official paperwork with high efficiency.",
-      s1Details: [
+    s1Details: [
         "Company formation in Qatar and MOCI procedures.",
         "Commercial registration and municipal licenses.",
+        "Launch Offer: Receive a professional website when requesting a commercial license.",
         "Online government applications."
       ],
 
@@ -262,11 +265,14 @@ export default function Home() {
 
       s3Title: "IT Support & Networks",
       s3Desc: "Delivering IT support solutions and setting up technical infrastructure for modern offices and enterprises.",
-      s3Details: [
+      
+   s3Details: [
+        "Maintenance of web pages software and professional website design.",
         "Network infrastructure and hardware setup.",
         "Corporate accessories and IT supplies.",
         "Comprehensive technical support."
       ],
+      webOfferBtn: "Explore Web Design & Setup Offer",
 
       s4Title: "Trading Services",
       s4Desc: "Integrated commercial services and supplying carefully selected goods in the Qatari market.",
@@ -347,7 +353,8 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-neutral-800 via-neutral-900 to-neutral-950 text-neutral-100 font-sans" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
       {/* الهيدر الأساسي */}
-      <header className="bg-neutral-800/95 border-neutral-700 backdrop-blur-md border-b sticky top-0 z-50">
+      <div className="sticky top-0 z-50">
+     <header className="bg-neutral-800/95 border-neutral-700 backdrop-blur-md border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
 
           <div className="flex items-center gap-3">
@@ -460,13 +467,31 @@ export default function Home() {
             </div>
           </div>
 
-          <Link
-            href="/magazine"
-            className="sm:absolute sm:left-1/2 sm:-translate-x-1/2 z-10 inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-emerald-400/60 bg-emerald-500/10 hover:bg-emerald-500 text-emerald-300 hover:text-neutral-950 text-xs font-bold transition"
-          >
-            <span>📖</span>
-            <span>{lang === 'ar' ? 'المجلة' : 'Magazine'}</span>
-          </Link>
+          <div className="sm:absolute sm:left-1/2 sm:-translate-x-1/2 z-10 flex flex-wrap items-center justify-center gap-2">
+            <Link
+              href="/magazine"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-500 hover:bg-emerald-400 text-neutral-950 text-xs font-bold transition shadow-sm"
+            >
+              <span>📰</span>
+              <span>{lang === 'ar' ? 'المجلة' : 'Magazine'}</span>
+            </Link>
+
+            <Link
+              href="/web-services"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-neutral-800 hover:bg-neutral-700 border border-emerald-500/60 text-emerald-300 text-xs font-bold transition shadow-sm"
+            >
+              <span>💻</span>
+              <span>{lang === 'ar' ? 'تصميم المواقع' : 'Web Design'}</span>
+            </Link>
+
+            <Link
+              href="/startup-package"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-neutral-800 hover:bg-neutral-700 border border-emerald-500/60 text-emerald-300 text-xs font-bold transition shadow-sm"
+            >
+              <span>🚀</span>
+              <span>{lang === 'ar' ? 'باقة التأسيس والموقع' : 'Setup & Web Package'}</span>
+            </Link>
+          </div>
 
           <div className="hidden sm:block text-xs text-neutral-400 font-medium">
             {current.workingHours}
@@ -474,7 +499,8 @@ export default function Home() {
         </div>
       </div>
       <NewsTicker lang={lang} />
-
+</div>
+      
       {/* Hero Section */}
       <section id="home" className="relative py-14 sm:py-20 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-neutral-700">
         <div className="max-w-4xl mx-auto text-center relative z-10 flex flex-col items-center">
@@ -557,7 +583,7 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div onClick={() => setSelectedService({ title: current.s1Title, desc: current.s1Desc, details: current.s1Details })} className="bg-neutral-800/50 p-6 rounded-2xl border border-neutral-700 hover:border-emerald-500/60 transition cursor-pointer flex flex-col justify-between">
+          <div onClick={() => setSelectedService({ title: current.s1Title, desc: current.s1Desc, details: current.s1Details, linkHref: '/web-services', linkText: current.webOfferBtn })} className="bg-neutral-800/50 p-6 rounded-2xl border border-neutral-700 hover:border-emerald-500/60 transition cursor-pointer flex flex-col justify-between">
             <div>
               <div className="w-12 h-12 rounded-xl bg-emerald-600/10 text-emerald-400 flex items-center justify-center mb-4">
                 <Building2 className="w-6 h-6" />
@@ -585,8 +611,7 @@ export default function Home() {
             </span>
           </div>
 
-          <div onClick={() => setSelectedService({ title: current.s3Title, desc: current.s3Desc, details: current.s3Details })} className="bg-neutral-800/50 p-6 rounded-2xl border border-neutral-700 hover:border-emerald-500/60 transition cursor-pointer flex flex-col justify-between">
-            <div>
+              <div onClick={() => setSelectedService({ title: current.s3Title, desc: current.s3Desc, details: current.s3Details, linkHref: '/web-services', linkText: current.webOfferBtn })} className="bg-neutral-800/50 p-6 rounded-2xl border border-neutral-700 hover:border-emerald-500/60 transition cursor-pointer flex flex-col justify-between">             <div>
               <div className="w-12 h-12 rounded-xl bg-emerald-600/10 text-emerald-400 flex items-center justify-center mb-4">
                 <Cpu className="w-6 h-6" />
               </div>
@@ -868,10 +893,15 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <div className="pt-3 flex items-center justify-end gap-3 border-t border-neutral-800">
+              <div className="pt-3 flex flex-wrap items-center justify-end gap-2.5 border-t border-neutral-800">
               <button onClick={() => setSelectedService(null)} className="px-4 py-2 rounded-xl bg-neutral-800 text-xs font-bold text-neutral-300">
                 {current.closeBtn}
               </button>
+              {selectedService.linkHref && (
+                <Link href={selectedService.linkHref} onClick={() => setSelectedService(null)} className="px-4 py-2 rounded-xl bg-neutral-700 hover:bg-neutral-600 border border-emerald-500/50 text-xs font-bold text-emerald-300 transition">
+                  {selectedService.linkText}
+                </Link>
+              )}
               <Link href="/start-up-form" onClick={() => setSelectedService(null)} className="px-4 py-2 rounded-xl bg-emerald-500 text-xs font-bold text-neutral-950">
                 {selectedService.actionText || current.requestService}
               </Link>

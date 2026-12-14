@@ -36,13 +36,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/web-services`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/startup-package`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/magazine`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/start-up-form`, // تم تصحيح المسافات إلى شرطات
+      url: `${baseUrl}/start-up-form`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
@@ -54,15 +66,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     },
   ];
-
-  // 2. هنا يمكنكِ مستقبلاً جلب مقالات magazine من قاعدة البيانات (Firebase) وإضافتها تلقائياً:
-  // const articles = await getArticlesFromFirebase();
-  // const dynamicArticles: MetadataRoute.Sitemap = articles.map((article) => ({
-  //   url: `${baseUrl}/magazine/${article.slug}`,
-  //   lastModified: new Date(article.updatedAt),
-  //   changeFrequency: 'weekly',
-  //   priority: 0.8,
-  // }));
 
   return [...staticPages];
 }

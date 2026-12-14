@@ -10,26 +10,46 @@ interface NewsTickerProps {
 const COMPANY_ADS = {
   en: [
     {
+      id: "ad-en-0",
+      text: "★ Establish Your Business Completely — Get a Professional Website When Requesting Your Commercial License",
+      link: "/web-services",
+    },
+    {
       id: "ad-en-1",
+      text: "★ Maintenance of Web Pages Software and Design & Digital Solutions in Qatar",
+      link: "/web-services",
+    },
+    {
+      id: "ad-en-2",
       text: "★ Government Transaction Clearance, Company Establishment, Business Solutions & Certified Translation in Qatar",
       link: "/pro-services",
     },
     {
-      id: "ad-en-2",
-      text: "★ Digital Solutions and Supply & Sale of Computers and Accessories in Doha",
-      link: "/services",
+      id: "ad-en-3",
+      text: "★ IT Support and Supply & Sale of Computers and Accessories in Doha",
+      link: "/#services",
     },
   ],
   ar: [
     {
+      id: "ad-ar-0",
+      text: "★ أسّس أعمالك معنا بالكامل — نمنحك موقعاً إلكترونياً احترافياً عند طلب الحصول على رخصة تجارية",
+      link: "/web-services",
+    },
+    {
       id: "ad-ar-1",
+      text: "★ جديدنا: صيانة برمجيات وتصميم صفحات المواقع الإلكترونية الاحترافية للشركات في قطر",
+      link: "/web-services",
+    },
+    {
+      id: "ad-ar-2",
       text: "★ خدمات تخليص المعاملات الحكومية وتأسيس الشركات وحلول الأعمال والترجمة المعتمدة في قطر",
       link: "/pro-services",
     },
     {
-      id: "ad-ar-2",
+      id: "ad-ar-3",
       text: "★ الحلول الرقمية وتوريد وبيع أجهزة الكمبيوتر واكسسواراتها بالدوحة",
-      link: "/services",
+      link: "/#services",
     },
   ],
 };
@@ -63,7 +83,7 @@ export default function NewsTicker({ lang = "en" }: NewsTickerProps) {
         .ticker-track {
           display: flex;
           width: max-content;
-          animation: ${isArabic ? "marquee-rtl" : "marquee-ltr"} 35s linear infinite;
+          animation: ${isArabic ? "marquee-rtl" : "marquee-ltr"} 45s linear infinite;
         }
         .ticker-track:hover {
           animation-play-state: paused;
