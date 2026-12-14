@@ -65,7 +65,7 @@ export default function WebServicesPage() {
           icon: Wrench,
         },
         {
-          title: 'الحماية والأمان وشهادات SSL',
+          title: 'خدمة تصميم الموقع وتطويره بأعلى درجات الحماية والتأمين',
           desc: 'تأمين المواقع ضد الثغرات، تفعيل شهادات الحماية المشفرة، وضمان استقرار الاستضافة وسرعة الاستجابة.',
           icon: ShieldCheck,
         },
@@ -120,8 +120,8 @@ export default function WebServicesPage() {
           icon: Wrench,
         },
         {
-          title: 'Security, SSL & Hosting Reliability',
-          desc: 'Full SSL encryption, vulnerability protection, and reliable cloud deployment for uninterrupted uptime.',
+          title: 'Website Design & Development with Top-Tier Security & Protection',
+          desc: 'Full data encryption, vulnerability protection, and reliable cloud deployment for uninterrupted uptime.',
           icon: ShieldCheck,
         },
         {

@@ -41,7 +41,7 @@ export default function StartupPackagePage() {
       badge: 'باقة الانطلاق المتكاملة لرواد الأعمال والمستثمرين في قطر',
       slogan: 'ابدأ مشروعك في قطر متكاملاً من اليوم الأول',
       subSlogan: 'تأسيس شركتك القانوني وهويتك الرقمية في باقة واحدة متكاملة',
-      desc: 'لا تبدأ شركتك بنصف جاهزية — نُنجز لك إجراءات تأسيس الشركة واستخراج السجل التجاري والرخصة التجارية، وبالتوازي نبني لك موقعك الإلكتروني الاحترافي لتنطلق في السوق القطري بقوة وثقة أمام عملائك وشركائك.',
+      desc: 'لا تبدأ شركتك بنصف جاهزية — نُنجز لك إجراءات تأسيس الشركة واستخراج السجل التجاري والرخصة الألكترونية، وبالتوازي نبني لك موقعك الإلكتروني الاحترافي لتنطلق في السوق القطري بقوة وثقة أمام عملائك وشركائك.',
       ctaStart: 'ابدأ طلب التأسيس والموقع الآن',
       ctaWhatsapp: 'تحدث مع مستشار التأسيس',
       journeyTitle: 'ماذا تشمل باقة التأسيس والموقع؟',
@@ -49,7 +49,7 @@ export default function StartupPackagePage() {
       pillars: [
         {
           step: 'المسار الأول: التأسيس القانوني والإداري',
-          title: 'إجراءات تأسيس الشركة والرخصة التجارية',
+          title: 'إجراءات تأسيس الشركة والرخصة الألكترونية',
           icon: Building2,
           items: [
             'حجز الاسم التجاري وصياغة عقد التأسيس وتوثيقه.',
@@ -66,7 +66,7 @@ export default function StartupPackagePage() {
             'تصميم موقع إلكتروني احترافي ثنائي اللغة (عربي / إنجليزي) يعكس نشاط شركتك.',
             'صفحات تعريفية متكاملة (من نحن، خدماتنا، بيانات التواصل، خريطة الموقع).',
             'ربط مباشر مع واتساب الأعمال ونماذج استقبال طلبات العملاء.',
-            'تهيئة أساسية لمحركات البحث وشهادة أمان SSL وجاهزية كاملة للجوال.',
+            'تصميم الموقع وتطويره بأعلى درجات الحماية والتأمين وجاهزية كاملة لجميع الأجهزة',
           ],
         },
       ],
@@ -99,7 +99,7 @@ export default function StartupPackagePage() {
       badge: 'All-in-One Launch Package for Entrepreneurs & Investors in Qatar',
       slogan: 'Launch Complete in Qatar from Day One',
       subSlogan: 'Your Legal Company Setup & Digital Identity in One Unified Package',
-      desc: 'Don’t launch halfway—we handle your company incorporation, Commercial Registration (CR), and Trade License while simultaneously building your official corporate website so you enter the Qatari market fully established.',
+      desc: 'Don’t launch halfway—we handle your company incorporation, Commercial Registration (CR), and E-License while simultaneously building your official corporate website so you enter the Qatari market fully established.',
       ctaStart: 'Start Your Setup & Web Application',
       ctaWhatsapp: 'Speak with a Setup Advisor',
       journeyTitle: 'What’s Included in the Setup & Web Package?',
@@ -107,7 +107,7 @@ export default function StartupPackagePage() {
       pillars: [
         {
           step: 'Track 01: Legal & Corporate Incorporation',
-          title: 'Company Formation & Trade Licensing',
+          title: 'Comprehensive Company Setup & E-License Issuance',
           icon: Building2,
           items: [
             'Trade name reservation, Articles of Association drafting, and attestation.',
@@ -124,7 +124,7 @@ export default function StartupPackagePage() {
             'Bilingual (Arabic / English) corporate website tailored to your licensed activities.',
             'Complete corporate sections (About Us, Services, Contact Details, Location Map).',
             'Direct WhatsApp Business integration and client inquiry forms.',
-            'Foundational SEO setup, SSL security certificate, and 100% mobile responsiveness.',
+            'Website design and development with the highest levels of protection, security, and full responsiveness across all devices.',
           ],
         },
       ],
