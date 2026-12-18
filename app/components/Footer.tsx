@@ -29,6 +29,7 @@ export default function Footer({ lang }: FooterProps) {
         { label: "باقة التأسيس والموقع الإلكتروني", href: "/startup-package" },
         { label: "تصميم المواقع والحلول الرقمية", href: "/web-services" },
         { label: "نموذج طلب تأسيس شركة", href: "/start-up-form" },
+        { label: "دخول السوق الصناعي", href: "/market-entry" },
       ],
 
       colContact: "التواصل والبوابات",
@@ -60,6 +61,7 @@ export default function Footer({ lang }: FooterProps) {
         { label: "Startup & Web Package", href: "/startup-package" },
         { label: "Web & Digital Solutions", href: "/web-services" },
         { label: "Company Setup Form", href: "/start-up-form" },
+        { label: "Industrial Market Entry", href: "/market-entry" },
       ],
 
       colContact: "Contact & Portals",

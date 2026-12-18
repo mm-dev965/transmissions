@@ -138,6 +138,9 @@ export default function Header({
               <Link href="/pro-services" className="hover:opacity-85 transition">
                 {t.proServices}
               </Link>
+              <Link href="/market-entry" className="hover:opacity-85 transition whitespace-nowrap">
+              {lang === 'ar' ? 'دخول السوق' : 'Market Entry'}
+              </Link>
               <Link href="/about" className="hover:opacity-85 transition">
                 {t.about}
               </Link>

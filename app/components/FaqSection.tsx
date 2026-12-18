@@ -15,9 +15,9 @@ const faqs = [
   },
   {
     qAr: "هل يمكن للمستثمرين الأجانب تأسيس شركات بقطر بملكية أجنبية 100%؟",
-    aAr: "نعم، يتيح قانون الاستثمار في قطر تأسيس شركات بقطر بملكية أجنبية تصل إلى 100% في معظم الأنشطة التجارية والخدمية والصناعية والتقنية دون الحاجة لشريك محلي، كما يمكن التأسيس بالشراكة مع شريك قطري بنسبة 51% / 49% حسب طبيعة النشاط. فريقنا يساعدك في اختيار الشكل القانوني الأنسب لمشروعك.",
+    aAr: "نعم، يتيح قانون الاستثمار في قطر تأسيس شركات بملكية أجنبية تصل إلى 100% في معظم الأنشطة التجارية والصناعية والخدمية. في البر الرئيسي (Mainland) تُطبّق عادةً الضرائب والرسوم الجمركية القياسية (مثل ضريبة شركات 10% وجمارك 5% وفق اللوائح)، بينما توفر المناطق الحرة (Free Zones) حوافز وإعفاءات ضريبية وجمركية مشروطة بطبيعة النشاط وإعادة التصدير. فريقنا يساعدك في اختيار المسار القانوني الأنسب لمشروعك.",
     qEn: "Can foreign investors establish a 100% foreign-owned company in Qatar?",
-    aEn: "Yes, Qatar's investment law allows 100% foreign ownership across most commercial, service, industrial, and technology activities without a local partner, or a 51%/49% partnership with a Qatari partner depending on the activity. Our team helps you select the optimal legal structure.",
+    aEn: "Yes, Qatar's investment law generally allows up to 100% foreign ownership across most commercial, service, industrial, and technology activities. Mainland companies are typically subject to standard corporate tax (generally 10% on foreign partners' share) and customs duties (generally 5% under GCC tariffs), while Free Zones offer tax and customs incentives subject to activity eligibility and re-export regulations. Our team helps you select the right legal structure for your business."
   },
   {
     qAr: "كم يستغرق تأسيس الشركات في قطر وما المستندات المطلوبة؟",
