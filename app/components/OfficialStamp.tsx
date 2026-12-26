@@ -85,13 +85,13 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             />
           </filter>
 
-          {/* القوس العلوي: في منتصف المسافة تماماً بين 58 و 86 (نصف القطر = 72) */}
+          {/* القوس العلوي: في منتصف المسافة بين 58 و 86 (نصف القطر = 72) */}
           <path
             id={`top-text-arc-${idPrefix}`}
             d="M 28,100 A 72,72 0 1,1 172,100"
             fill="none"
           />
-          {/* القوس السفلي: في منتصف المسافة تماماً بين 58 و 86 (نصف القطر = 72) */}
+          {/* القوس السفلي: في منتصف المسافة بين 58 و 86 (نصف القطر = 72) */}
           <path
             id={`bottom-text-arc-${idPrefix}`}
             d="M 28,100 A 72,72 0 0,0 172,100"
@@ -129,12 +129,12 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </g>
 
         <g className="text-white">
-          {/* النص العلوي موزون في نص المسافة بين الدائرتين */}
+          {/* دولة قطر كبيرة فوق */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '13.5' : '11.5'}
-            fontWeight="800"
-            letterSpacing={isArabic ? '0' : '1.4'}
+            fontSize={isArabic ? '18' : '14'}
+            fontWeight="900"
+            letterSpacing={isArabic ? '0' : '1.6'}
           >
             <textPath
               href={`#top-text-arc-${idPrefix}`}
@@ -142,16 +142,40 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
               textAnchor="middle"
               dominantBaseline="central"
             >
-              {isArabic ? 'دولة قطر • معتمد رسمياً' : 'STATE OF QATAR • OFFICIAL'}
+              {isArabic ? 'دولة قطر' : 'STATE OF QATAR'}
             </textPath>
           </text>
 
-          {/* النص السفلي موزون في نص المسافة بين الدائرتين */}
+          {/* نجمة من الناحية اليسرى واليمنى بين القوسين */}
+          <text
+            x="28"
+            y="100"
+            textAnchor="middle"
+            dominantBaseline="central"
+            fill="#34d399"
+            fontSize="14"
+            fontWeight="900"
+          >
+            ★
+          </text>
+          <text
+            x="172"
+            y="100"
+            textAnchor="middle"
+            dominantBaseline="central"
+            fill="#34d399"
+            fontSize="14"
+            fontWeight="900"
+          >
+            ★
+          </text>
+
+          {/* النص السفلي: شركة معتمدة رسمياً بموجب القانون القطري */}
           <text
             fill="#34d399"
-            fontSize={isArabic ? '13' : '11'}
+            fontSize={isArabic ? '9.8' : '8.2'}
             fontWeight="800"
-            letterSpacing={isArabic ? '0' : '1.3'}
+            letterSpacing={isArabic ? '0' : '0.6'}
           >
             <textPath
               href={`#bottom-text-arc-${idPrefix}`}
@@ -159,10 +183,13 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
               textAnchor="middle"
               dominantBaseline="central"
             >
-              {isArabic ? 'بموجب القانون القطري' : 'UNDER QATARI LAW'}
+              {isArabic
+                ? 'شركة معتمدة رسمياً بموجب القانون القطري'
+                : 'OFFICIALLY CERTIFIED UNDER QATARI LAW'}
             </textPath>
           </text>
 
+          {/* اسم الشركة */}
           <text
             x="100"
             y="72"
@@ -175,19 +202,21 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             {isArabic ? 'ترانس ميشنز' : 'TRANS MISSIONS'}
           </text>
 
+          {/* رقم السجل التجاري بحجم أصغر ومريح جوه الإطار */}
           <text
             x="100"
             y="101"
             textAnchor="middle"
             dominantBaseline="central"
             fill="#34d399"
-            fontSize={isArabic ? '19' : '18.5'}
+            fontSize={isArabic ? '14.5' : '14.5'}
             fontWeight="900"
-            letterSpacing="0.8"
+            letterSpacing="0.5"
           >
             {isArabic ? `س.ت ${crNumber}` : `CR ${crNumber}`}
           </text>
 
+          {/* الشكل القانوني */}
           <text
             x="100"
             y="134"
@@ -242,8 +271,8 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             <div className="text-center space-y-1 border-t border-white/15 pt-3 w-full">
               <p className="text-xs font-extrabold text-white">
                 {isArabic
-                  ? 'تأسست بموجب القانون القطري'
-                  : 'Established Under Qatari Law'}
+                  ? 'شركة معتمدة رسمياً بموجب القانون القطري'
+                  : 'Officially Certified Under Qatari Law'}
               </p>
               <p className="text-base font-black text-emerald-400 tracking-wider">
                 {isArabic ? `سجل تجاري رقم: ${crNumber}` : `CR No: ${crNumber}`}
