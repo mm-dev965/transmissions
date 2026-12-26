@@ -148,10 +148,10 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             </textPath>
           </text>
 
-          {/* نجمتان فاصلتان على الجانبين */}
+          {/* نجمتان فاصلتان على الجانبين (مرفوعتان قليلاً في الإنجليزي فقط) */}
           <text
             x="28"
-            y="95"
+            y={isArabic ? '95' : '82'}
             textAnchor="middle"
             dominantBaseline="central"
             fill="#34d399"
@@ -162,7 +162,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
           </text>
           <text
             x="172"
-            y="95"
+            y={isArabic ? '95' : '82'}
             textAnchor="middle"
             dominantBaseline="central"
             fill="#34d399"
