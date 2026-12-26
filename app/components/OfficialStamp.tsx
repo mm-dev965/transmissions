@@ -1,8 +1,7 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import { X } from 'lucide-react';
 
 interface OfficialStampProps {
   isArabic?: boolean;
@@ -15,10 +14,48 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [coords, setCoords] = useState<{ top: number; left: number; isRightAligned: boolean }>({
+    top: 0,
+    left: 0,
+    isRightAligned: false,
+  });
+  const stampRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  const updatePosition = () => {
+    if (!stampRef.current) return;
+    const rect = stampRef.current.getBoundingClientRect();
+    const isMobile = window.innerWidth < 640;
+
+    if (isMobile) {
+      setCoords({
+        top: rect.bottom + 8,
+        left: window.innerWidth / 2,
+        isRightAligned: false,
+      });
+    } else {
+      setCoords({
+        top: rect.bottom + 10,
+        left: isArabic ? rect.right : rect.left,
+        isRightAligned: isArabic,
+      });
+    }
+  };
+
+  const handleOpen = () => {
+    updatePosition();
+    setIsOpen(true);
+  };
+
+  const handleToggle = () => {
+    if (!isOpen) {
+      updatePosition();
+    }
+    setIsOpen((prev) => !prev);
+  };
 
   const renderAuthenticSeal = (isLarge = false) => {
     const idPrefix = isLarge ? 'lg' : 'sm';
@@ -166,55 +203,52 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
   return (
     <>
       <div
+        ref={stampRef}
         className="relative flex items-center justify-center shrink-0 mx-0.5 md:mx-2 cursor-pointer"
-        onClick={() => setIsOpen(true)}
-        title={isArabic ? 'اضغط لعرض الختم الرسمي' : 'Click to view official stamp'}
+        onMouseEnter={handleOpen}
+        onMouseLeave={() => setIsOpen(false)}
+        onClick={handleToggle}
       >
         <div className="w-10 h-10 sm:w-14 sm:h-14 md:w-[96px] md:h-[96px] md:-my-2 -rotate-12 opacity-95 hover:opacity-100 hover:scale-105 hover:rotate-0 transition-all duration-300">
           {renderAuthenticSeal(false)}
         </div>
       </div>
 
-      {/* النافذة التفاعلية فوق الصفحة كلها باستخدام Portal */}
+      {/* البطاقة التفاعلية تطلع تحت الختم مباشرة وفوق كل الأشرطة بدون تعتيم الصفحة */}
       {mounted &&
         isOpen &&
         createPortal(
           <div
-            className="fixed inset-0 z-[999999] flex items-center justify-center bg-black/75 backdrop-blur-sm p-4"
-            onClick={() => setIsOpen(false)}
+            style={{
+              position: 'fixed',
+              top: `${coords.top}px`,
+              left: `${coords.left}px`,
+              transform:
+                typeof window !== 'undefined' && window.innerWidth < 640
+                  ? 'translateX(-50%)'
+                  : coords.isRightAligned
+                  ? 'translateX(-100%)'
+                  : 'none',
+            }}
+            className="w-64 sm:w-72 p-5 sm:p-6 rounded-3xl bg-neutral-900 border-2 border-white/25 shadow-[0_25px_60px_rgba(0,0,0,0.95)] flex flex-col items-center gap-3 pointer-events-none z-[999999]"
+            dir={isArabic ? 'rtl' : 'ltr'}
           >
-            <div
-              className="relative w-full max-w-xs p-6 rounded-3xl bg-neutral-900 border-2 border-white/25 shadow-[0_25px_60px_rgba(0,0,0,0.95)] flex flex-col items-center gap-4"
-              dir={isArabic ? 'rtl' : 'ltr'}
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                type="button"
-                onClick={() => setIsOpen(false)}
-                className="absolute top-3 end-3 p-1.5 rounded-full bg-neutral-800 hover:bg-neutral-700 text-neutral-300 hover:text-white transition"
-                aria-label="Close"
-              >
-                <X className="w-5 h-5" />
-              </button>
-
-              <div className="w-52 h-52 -rotate-6 mt-2">
-                {renderAuthenticSeal(true)}
-              </div>
-
-              <div className="text-center space-y-1 border-t border-white/15 pt-3 w-full">
-                <p className="text-sm font-extrabold text-white">
-                  {isArabic
-                    ? 'تأسست بموجب القانون القطري'
-                    : 'Established Under Qatari Law'}
-                </p>
-                <p className="text-lg font-black text-emerald-400 tracking-wider">
-                  {isArabic ? `سجل تجاري رقم: ${crNumber}` : `CR No: ${crNumber}`}
-                </p>
-              </div>
+            <div className="w-44 h-44 sm:w-48 sm:h-48 -rotate-6">
+              {renderAuthenticSeal(true)}
+            </div>
+            <div className="text-center space-y-1 border-t border-white/15 pt-3 w-full">
+              <p className="text-xs font-extrabold text-white">
+                {isArabic
+                  ? 'تأسست بموجب القانون القطري'
+                  : 'Established Under Qatari Law'}
+              </p>
+              <p className="text-base font-black text-emerald-400 tracking-wider">
+                {isArabic ? `سجل تجاري رقم: ${crNumber}` : `CR No: ${crNumber}`}
+              </p>
             </div>
           </div>,
           document.body
         )}
     </>
   );
-};
+}
