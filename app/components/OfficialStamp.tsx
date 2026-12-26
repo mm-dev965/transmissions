@@ -85,16 +85,16 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             />
           </filter>
 
-          {/* القوس العلوي */}
+          {/* القوس العلوي - في المنتصف بالظبط */}
           <path
             id={`top-text-arc-${idPrefix}`}
             d="M 28,100 A 72,72 0 1,1 172,100"
             fill="none"
           />
-          {/* القوس السفلي */}
+          {/* القوس السفلي - نفس نصف القطر لانحناء متماثل تماماً */}
           <path
             id={`bottom-text-arc-${idPrefix}`}
-            d="M 26,100 A 74,74 0 0,0 174,100"
+            d="M 28,100 A 72,72 0 0,0 172,100"
             fill="none"
           />
         </defs>
@@ -129,10 +129,10 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </g>
 
         <g className="text-white">
-          {/* القوس العلوي: ترانس ميشنز للتجارة والخدمات في العربي، و QATAR في الإنجليزي */}
+          {/* القوس العلوي */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '15' : '19'}
+            fontSize={isArabic ? '16' : '19'}
             fontWeight="900"
             letterSpacing={isArabic ? '0' : '6'}
           >
@@ -175,7 +175,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
           {/* القوس السفلي */}
           <text
             fill="#34d399"
-            fontSize={isArabic ? '15.5' : '8.8'}
+            fontSize={isArabic ? '16.5' : '8.8'}
             fontWeight="900"
             letterSpacing={isArabic ? '0' : '0.2'}
           >
