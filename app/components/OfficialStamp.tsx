@@ -132,7 +132,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
           {/* القوس العلوي: ترانس ميشنز للتجارة والخدمات في العربي، و QATAR في الإنجليزي */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '12.5' : '16'}
+            fontSize={isArabic ? '15' : '19'}
             fontWeight="900"
             letterSpacing={isArabic ? '0' : '6'}
           >
@@ -141,7 +141,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
               startOffset="50%"
               textAnchor="middle"
               dominantBaseline="central"
-              textLength={isArabic ? undefined : '100'}
+              textLength={isArabic ? undefined : '120'}
               lengthAdjust={isArabic ? undefined : 'spacing'}
             >
               {isArabic ? 'ترانس ميشنز للتجارة والخدمات' : 'QATAR'}
@@ -172,12 +172,12 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             ★
           </text>
 
-          {/* القوس السفلي: تأسست بموجب القانون القطري في العربي */}
+          {/* القوس السفلي */}
           <text
             fill="#34d399"
-            fontSize={isArabic ? '13' : '7.5'}
+            fontSize={isArabic ? '15.5' : '8.8'}
             fontWeight="900"
-            letterSpacing={isArabic ? '0' : '0.3'}
+            letterSpacing={isArabic ? '0' : '0.2'}
           >
             <textPath
               href={`#bottom-text-arc-${idPrefix}`}
