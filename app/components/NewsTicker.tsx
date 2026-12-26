@@ -10,6 +10,11 @@ interface NewsTickerProps {
 const COMPANY_ADS = {
   en: [
     {
+      id: "ad-en-cr",
+      text: "✓ Trans Missions is Officially Certified Under Qatari Law — CR No: 210470",
+      link: "/about",
+    },
+    {
       id: "ad-en-0",
       text: "★ Establish Your Business Completely — Get a Professional Website When Requesting Your Commercial License",
       link: "/web-services",
@@ -31,6 +36,11 @@ const COMPANY_ADS = {
     },
   ],
   ar: [
+    {
+      id: "ad-ar-cr",
+      text: "✓ شركة ترانس ميشنز معتمدة رسمياً طبقاً للقانون القطري — سجل تجاري رقم: 210470",
+      link: "/about",
+    },
     {
       id: "ad-ar-0",
       text: "★ أسّس أعمالك معنا بالكامل — نمنحك موقعاً إلكترونياً احترافياً عند طلب الحصول على رخصة تجارية",
