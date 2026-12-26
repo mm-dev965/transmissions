@@ -129,20 +129,22 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </g>
 
         <g className="text-white">
-          {/* دولة قطر */}
+          {/* دولة قطر - ممطوطة ومتوزعة من النجمة للنجمة */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '19' : '14.5'}
+            fontSize={isArabic ? '20' : '15'}
             fontWeight="900"
-            letterSpacing={isArabic ? '0' : '1.6'}
+            letterSpacing={isArabic ? '0' : '3.5'}
           >
             <textPath
               href={`#top-text-arc-${idPrefix}`}
               startOffset="50%"
               textAnchor="middle"
               dominantBaseline="central"
+              textLength="145"
+              lengthAdjust="spacing"
             >
-              {isArabic ? 'دولة قطر' : 'STATE OF QATAR'}
+              {isArabic ? 'دولــــة قـطــــر' : 'STATE OF QATAR'}
             </textPath>
           </text>
 
