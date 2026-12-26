@@ -70,7 +70,7 @@ export default function Header({
 
   return (
     <div className="sticky top-0 z-50">
-      <header className="bg-neutral-800/95 border-neutral-700 backdrop-blur-md border-b">
+      <header className="relative z-50 bg-neutral-800/95 border-neutral-700 backdrop-blur-md border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 shrink-0">
             <Link
@@ -150,7 +150,7 @@ export default function Header({
 
                 {communicateDropdownOpen && (
                   <div
-                    className={`absolute top-full mt-2 w-64 rounded-2xl bg-neutral-800 border border-neutral-700 shadow-2xl py-2 z-50 ${
+                    className={`absolute top-full mt-2 w-64 rounded-2xl bg-neutral-900 border border-neutral-700 shadow-2xl py-2 z-[100] ${
                       isAr ? 'right-0 text-right' : 'left-0 text-left'
                     }`}
                     dir={isAr ? 'rtl' : 'ltr'}
@@ -250,7 +250,7 @@ export default function Header({
       </header>
 
       {/* شريط السوشيال ميديا وواتساب + الزراير */}
-      <div className="bg-neutral-900/90 border-b border-neutral-800 py-2.5 px-4 sm:px-8">
+      <div className="relative z-10 bg-neutral-900/90 border-b border-neutral-800 py-2.5 px-4 sm:px-8">
         <div className="relative max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-neutral-300">
           <div className="flex items-center gap-3.5">
             <span className="font-bold text-emerald-400 text-sm">{t.followUs}</span>
@@ -311,7 +311,9 @@ export default function Header({
         </div>
       </div>
 
-      <NewsTicker lang={lang} />
+      <div className="relative z-10">
+        <NewsTicker lang={lang} />
+      </div>
     </div>
   );
 }
