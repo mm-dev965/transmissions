@@ -129,22 +129,22 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </g>
 
         <g className="text-white">
-          {/* القوس العلوي: ترانس ميشنز للتجارة والخدمات في العربي، و STATE OF QATAR في الإنجليزي */}
+          {/* القوس العلوي: ترانس ميشنز للتجارة والخدمات في العربي، و QATAR في الإنجليزي */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '12.5' : '15'}
+            fontSize={isArabic ? '12.5' : '16'}
             fontWeight="900"
-            letterSpacing={isArabic ? '0' : '3.5'}
+            letterSpacing={isArabic ? '0' : '6'}
           >
             <textPath
               href={`#top-text-arc-${idPrefix}`}
               startOffset="50%"
               textAnchor="middle"
               dominantBaseline="central"
-              textLength={isArabic ? undefined : '145'}
+              textLength={isArabic ? undefined : '100'}
               lengthAdjust={isArabic ? undefined : 'spacing'}
             >
-              {isArabic ? 'ترانس ميشنز للتجارة والخدمات' : 'STATE OF QATAR'}
+              {isArabic ? 'ترانس ميشنز للتجارة والخدمات' : 'QATAR'}
             </textPath>
           </text>
 
