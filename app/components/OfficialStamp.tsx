@@ -168,20 +168,21 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
 
   return (
     <div
-      className="relative hidden md:flex items-center justify-center shrink-0 mx-2 z-[99999]"
+      className="relative flex items-center justify-center shrink-0 mx-1 md:mx-2 z-[99999]"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
+      onClick={() => setIsHovered((prev) => !prev)}
     >
-      {/* الختم داخل الهيدر */}
-      <div className="w-[96px] h-[96px] -my-2 -rotate-12 cursor-pointer opacity-95 hover:opacity-100 hover:scale-105 hover:rotate-0 transition-all duration-300">
+      {/* الختم داخل الهيدر - ظاهر على الموبايل والكمبيوتر */}
+      <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-[96px] md:h-[96px] md:-my-2 -rotate-12 cursor-pointer opacity-95 hover:opacity-100 hover:scale-105 hover:rotate-0 transition-all duration-300">
         {renderAuthenticSeal(false)}
       </div>
 
       {/* البطاقة التفاعلية الكبيرة بخلفية مصمتة */}
       {isHovered && (
         <div
-          className={`absolute top-full mt-3 w-72 p-6 rounded-3xl bg-neutral-900 border-2 border-white/25 shadow-[0_25px_60px_rgba(0,0,0,0.95)] flex flex-col items-center gap-3 pointer-events-none z-[99999] ${
-            isArabic ? 'right-0' : 'left-0'
+          className={`fixed sm:absolute top-20 sm:top-full sm:mt-3 left-1/2 -translate-x-1/2 sm:translate-x-0 w-72 p-6 rounded-3xl bg-neutral-900 border-2 border-white/25 shadow-[0_25px_60px_rgba(0,0,0,0.95)] flex flex-col items-center gap-3 z-[99999] ${
+            isArabic ? 'sm:left-auto sm:right-0' : 'sm:right-auto sm:left-0'
           }`}
           dir={isArabic ? 'rtl' : 'ltr'}
         >
