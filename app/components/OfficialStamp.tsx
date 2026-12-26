@@ -91,7 +91,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             d="M 28,100 A 72,72 0 1,1 172,100"
             fill="none"
           />
-          {/* القوس السفلي موسع قليلاً لاحتواء الجملة بخط واضح وكبير */}
+          {/* القوس السفلي */}
           <path
             id={`bottom-text-arc-${idPrefix}`}
             d="M 26,100 A 74,74 0 0,0 174,100"
@@ -129,10 +129,10 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </g>
 
         <g className="text-white">
-          {/* دولة قطر - ممطوطة ومتوزعة من النجمة للنجمة */}
+          {/* القوس العلوي: شركة ترانس ميشنز للتجارة والخدمات في العربي، و STATE OF QATAR في الإنجليزي */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '20' : '15'}
+            fontSize={isArabic ? '11.5' : '15'}
             fontWeight="900"
             letterSpacing={isArabic ? '0' : '3.5'}
           >
@@ -141,14 +141,14 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
               startOffset="50%"
               textAnchor="middle"
               dominantBaseline="central"
-              textLength="145"
-              lengthAdjust="spacing"
+              textLength={isArabic ? undefined : '145'}
+              lengthAdjust={isArabic ? undefined : 'spacing'}
             >
-              {isArabic ? 'دولــــة قـطــــر' : 'STATE OF QATAR'}
+              {isArabic ? 'شركة ترانس ميشنز للتجارة والخدمات' : 'STATE OF QATAR'}
             </textPath>
           </text>
 
-          {/* نجمتان فاصلتان على الجانبين (مرفوعتان قليلاً في الإنجليزي فقط) */}
+          {/* نجمتان فاصلتان على الجانبين */}
           <text
             x="28"
             y={isArabic ? '95' : '82'}
@@ -172,10 +172,10 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             ★
           </text>
 
-          {/* الجملة السفلية بنفس سُمك خط دولة قطر وبأكبر حجم يناسب القوس */}
+          {/* القوس السفلي: شركة ذات مسئولية محدودة في العربي */}
           <text
             fill="#34d399"
-            fontSize={isArabic ? '12.5' : '7.5'}
+            fontSize={isArabic ? '13' : '7.5'}
             fontWeight="900"
             letterSpacing={isArabic ? '0' : '0.3'}
           >
@@ -186,7 +186,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
               dominantBaseline="central"
             >
               {isArabic
-                ? 'شركة تأسست ومعتمدة رسمياً بموجب القانون القطري'
+                ? 'شركة ذات مسئولية محدودة'
                 : 'ESTABLISHED & OFFICIALLY CERTIFIED UNDER QATARI LAW'}
             </textPath>
           </text>
