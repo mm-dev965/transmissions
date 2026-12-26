@@ -129,10 +129,10 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </g>
 
         <g className="text-white">
-          {/* القوس العلوي: شركة ترانس ميشنز للتجارة والخدمات في العربي، و STATE OF QATAR في الإنجليزي */}
+          {/* القوس العلوي: ترانس ميشنز للتجارة والخدمات في العربي، و STATE OF QATAR في الإنجليزي */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '11.5' : '15'}
+            fontSize={isArabic ? '12.5' : '15'}
             fontWeight="900"
             letterSpacing={isArabic ? '0' : '3.5'}
           >
@@ -144,7 +144,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
               textLength={isArabic ? undefined : '145'}
               lengthAdjust={isArabic ? undefined : 'spacing'}
             >
-              {isArabic ? 'شركة ترانس ميشنز للتجارة والخدمات' : 'STATE OF QATAR'}
+              {isArabic ? 'ترانس ميشنز للتجارة والخدمات' : 'STATE OF QATAR'}
             </textPath>
           </text>
 
@@ -172,7 +172,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             ★
           </text>
 
-          {/* القوس السفلي: شركة ذات مسئولية محدودة في العربي */}
+          {/* القوس السفلي: تأسست بموجب القانون القطري في العربي */}
           <text
             fill="#34d399"
             fontSize={isArabic ? '13' : '7.5'}
@@ -186,7 +186,7 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
               dominantBaseline="central"
             >
               {isArabic
-                ? 'شركة ذات مسئولية محدودة'
+                ? 'تأسست بموجب القانون القطري'
                 : 'ESTABLISHED & OFFICIALLY CERTIFIED UNDER QATARI LAW'}
             </textPath>
           </text>
