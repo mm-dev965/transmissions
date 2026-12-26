@@ -85,14 +85,16 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
             />
           </filter>
 
+          {/* القوس العلوي: في منتصف المسافة تماماً بين 58 و 86 (نصف القطر = 72) */}
           <path
             id={`top-text-arc-${idPrefix}`}
-            d="M 26,100 A 74,74 0 1,1 174,100"
+            d="M 28,100 A 72,72 0 1,1 172,100"
             fill="none"
           />
+          {/* القوس السفلي: في منتصف المسافة تماماً بين 58 و 86 (نصف القطر = 72) */}
           <path
             id={`bottom-text-arc-${idPrefix}`}
-            d="M 24,100 A 76,76 0 0,0 176,100"
+            d="M 28,100 A 72,72 0 0,0 172,100"
             fill="none"
           />
         </defs>
@@ -127,27 +129,29 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </g>
 
         <g className="text-white">
+          {/* النص العلوي موزون في نص المسافة بين الدائرتين */}
           <text
             fill="currentColor"
-            fontSize={isArabic ? '15.5' : '12'}
+            fontSize={isArabic ? '13.5' : '11.5'}
             fontWeight="800"
-            letterSpacing={isArabic ? '0' : '1.2'}
+            letterSpacing={isArabic ? '0' : '1.4'}
           >
             <textPath
               href={`#top-text-arc-${idPrefix}`}
               startOffset="50%"
               textAnchor="middle"
-              dominantBaseline="middle"
+              dominantBaseline="central"
             >
               {isArabic ? 'دولة قطر • معتمد رسمياً' : 'STATE OF QATAR • OFFICIAL'}
             </textPath>
           </text>
 
+          {/* النص السفلي موزون في نص المسافة بين الدائرتين */}
           <text
             fill="#34d399"
-            fontSize={isArabic ? '15' : '11.5'}
+            fontSize={isArabic ? '13' : '11'}
             fontWeight="800"
-            letterSpacing={isArabic ? '0' : '1'}
+            letterSpacing={isArabic ? '0' : '1.3'}
           >
             <textPath
               href={`#bottom-text-arc-${idPrefix}`}
@@ -214,7 +218,6 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         </div>
       </div>
 
-      {/* البطاقة التفاعلية تطلع تحت الختم مباشرة وفوق كل الأشرطة بدون تعتيم الصفحة */}
       {mounted &&
         isOpen &&
         createPortal(
@@ -251,4 +254,4 @@ export const OfficialStamp: React.FC<OfficialStampProps> = ({
         )}
     </>
   );
-}
+};
