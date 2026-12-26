@@ -39,6 +39,21 @@ const nextConfig: NextConfig = {
         destination: "/pro-services",
         permanent: true,
       },
+      {
+        source: "/mol",
+        destination: "/pro-services",
+        permanent: true,
+      },
+      {
+        source: "/projects",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/power-of-attorney-poa-processing-in-arabic-english",
+        destination: "/pro-services",
+        permanent: true,
+      },
     ];
   },
 };
