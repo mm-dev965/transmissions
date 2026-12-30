@@ -84,7 +84,7 @@ export default function CompanyProfilePage() {
                   ? "البروفايل التعريفي | ترانس ميشنز"
                   : "Company Profile | Trans Missions"}
               </h1>
-              <p className="text-[11px] text-neutral-300">
+              <p className="text-xs text-neutral-300">
                 {isAr
                   ? "اضغطي على طرف الصفحة أو اسحبيها للتقليب كالمجلة"
                   : "Click page edges or drag to flip like a magazine"}
@@ -95,7 +95,7 @@ export default function CompanyProfilePage() {
           <div className="flex flex-wrap items-center gap-2">
             <button
               onClick={toggleLang}
-              className="flex items-center gap-1.5 bg-neutral-800 hover:bg-neutral-700 border border-emerald-500/60 text-emerald-300 text-xs font-bold px-3 py-2 rounded-lg transition cursor-pointer"
+              className="flex items-center gap-1.5 bg-neutral-800 hover:bg-neutral-700 border border-emerald-500/60 text-emerald-300 text-xs sm:text-sm font-bold px-3 py-2 rounded-lg transition cursor-pointer"
             >
               <Globe size={15} />
               <span>{isAr ? "English" : "عربي"}</span>
@@ -103,7 +103,7 @@ export default function CompanyProfilePage() {
 
             <button
               onClick={() => window.print()}
-              className="flex items-center gap-1.5 bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 text-white text-xs px-3 py-2 rounded-lg transition cursor-pointer"
+              className="flex items-center gap-1.5 bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 text-white text-xs sm:text-sm px-3 py-2 rounded-lg transition cursor-pointer"
             >
               <Printer size={15} />
               <span>{isAr ? "طباعة / PDF" : "Print / PDF"}</span>
@@ -111,7 +111,7 @@ export default function CompanyProfilePage() {
 
             <a
               href="tel:+97450080984"
-              className="flex items-center gap-1.5 bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 text-white text-xs px-3 py-2 rounded-lg transition"
+              className="flex items-center gap-1.5 bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 text-white text-xs sm:text-sm px-3 py-2 rounded-lg transition"
             >
               <Phone size={15} className="text-emerald-400" />
               <span dir="ltr">+974 5008 0984</span>
@@ -121,7 +121,7 @@ export default function CompanyProfilePage() {
               href="https://wa.me/97431230084"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-3 py-2 rounded-lg transition"
+              className="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-3 py-2 rounded-lg transition"
             >
               <MessageCircle size={15} />
               <span dir="ltr">+974 3123 0084</span>
@@ -188,10 +188,10 @@ export default function CompanyProfilePage() {
                   />
                   <div className="relative z-10 flex flex-col justify-between h-full border-2 border-emerald-500/60 rounded-xl p-6 bg-neutral-950/75 backdrop-blur-[2px]">
                     <div className="flex justify-between items-center">
-                      <span className="text-[11px] tracking-widest uppercase text-emerald-400 font-bold">
+                      <span className="text-xs tracking-widest uppercase text-emerald-400 font-bold">
                         Company Profile 2026
                       </span>
-                      <span className="text-[11px] bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-3 py-1 rounded-full">
+                      <span className="text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-3 py-1 rounded-full">
                         {isAr ? "سجل تجاري: 210470" : "CR No: 210470"}
                       </span>
                     </div>
@@ -212,14 +212,14 @@ export default function CompanyProfilePage() {
                             : "Trading & Services W.L.L"}
                         </span>
                       </h2>
-                      <p className="text-xs sm:text-sm text-neutral-200 leading-relaxed max-w-xs mx-auto">
+                      <p className="text-sm text-neutral-200 leading-relaxed max-w-xs mx-auto">
                         {isAr
                           ? "تأسيس الشركات • الترجمة المعتمدة • تصميم المواقع وحلول الـ IT • والخدمات التجارية المتكاملة في قطر."
                           : "Company Formation • Certified Translation • Web Design & IT Solutions • Integrated Commercial Services in Qatar."}
                       </p>
                     </div>
 
-                    <div className="border-t border-neutral-700 pt-3 flex items-center justify-between text-[11px] text-neutral-300">
+                    <div className="border-t border-neutral-700 pt-3 flex items-center justify-between text-xs text-neutral-300">
                       <span>
                         {isAr
                           ? "مول المرقاب - السد، الدوحة، قطر"
@@ -244,7 +244,7 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs sm:text-[13px] mb-1">
                       <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
                       <span>{isAr ? "من نحن" : "About Us"}</span>
                     </div>
@@ -253,7 +253,7 @@ export default function CompanyProfilePage() {
                         ? "شريكك المعتمد في قلب السوق القطري"
                         : "Your Trusted Partner in the Qatari Market"}
                     </h3>
-                    <p className="text-neutral-600 text-xs leading-6 mb-4">
+                    <p className="text-neutral-600 text-sm leading-6 mb-4">
                       {isAr
                         ? "شركة ترانس ميشنز للتجارة والخدمات (ذ.م.م) مسجلة رسمياً في دولة قطر (سجل تجاري رقم 210470) ومقرها مول المرقاب - السد، الدوحة. نجمع بين خدمات تأسيس الشركات وتعقيب المعاملات، الترجمة والطباعة، والحلول الرقمية وتوريد المستلزمات التجارية تحت سقف واحد."
                         : "Trans Missions Trading & Services W.L.L is officially registered in Qatar (CR No: 210470), headquartered at Al Mirqab Mall - Al Sadd, Doha. We unite company formation, PRO services, translation & printing, digital IT solutions, and commercial trading under one roof."}
@@ -261,20 +261,20 @@ export default function CompanyProfilePage() {
 
                     <div className="space-y-2.5">
                       <div className="bg-neutral-50 border border-neutral-200 rounded-lg p-3">
-                        <h4 className="font-bold text-neutral-900 text-xs mb-1">
+                        <h4 className="font-bold text-neutral-900 text-sm mb-1">
                           {isAr ? "رؤيتنا" : "Our Vision"}
                         </h4>
-                        <p className="text-[11px] text-neutral-600 leading-5">
+                        <p className="text-xs sm:text-[13px] text-neutral-600 leading-5">
                           {isAr
                             ? "أن نكون الخيار الأول لرواد الأعمال والشركات لتأسيس وتشغيل وتطوير أعمالهم في دولة قطر بسرعة وكفاءة."
                             : "To be the first choice for entrepreneurs and companies to establish, operate, and grow their business in Qatar."}
                         </p>
                       </div>
                       <div className="bg-emerald-50 border border-emerald-200 rounded-lg p-3">
-                        <h4 className="font-bold text-emerald-900 text-xs mb-1">
+                        <h4 className="font-bold text-emerald-900 text-sm mb-1">
                           {isAr ? "قيمنا الأساسية" : "Core Values"}
                         </h4>
-                        <p className="text-[11px] text-emerald-800 leading-5">
+                        <p className="text-xs sm:text-[13px] text-emerald-800 leading-5">
                           {isAr
                             ? "السرعة • الشفافية • الالتزام بالقوانين القطرية • الدعم المستمر بعد التأسيس."
                             : "Speed • Transparency • Compliance with Qatari Law • Ongoing Post-Setup Support."}
@@ -283,7 +283,7 @@ export default function CompanyProfilePage() {
                     </div>
                   </div>
 
-                  <div className="flex justify-between items-center text-[11px] text-neutral-400 border-t pt-2.5">
+                  <div className="flex justify-between items-center text-xs text-neutral-400 border-t pt-2.5">
                     <span>
                       {isAr
                         ? "ترانس ميشنز للتجارة والخدمات"
@@ -305,7 +305,7 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs sm:text-[13px] mb-1">
                       <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
                       <span>{isAr ? "خدماتنا الرئيسية" : "Core Services"}</span>
                     </div>
@@ -321,12 +321,12 @@ export default function CompanyProfilePage() {
                           <Building2 size={18} />
                         </div>
                         <div>
-                          <h4 className="font-bold text-neutral-900 text-xs">
+                          <h4 className="font-bold text-neutral-900 text-sm">
                             {isAr
                               ? "تأسيس الشركات ودخول السوق القطري"
                               : "Company Setup & Market Entry"}
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-5 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "إصدار وتعديل السجلات والرخص التجارية، اختيار الأنشطة عبر النافذة الواحدة، وتأسيس شركات بملكية أجنبية أو بشراكة قطرية."
                               : "Issuing and amending CRs & trade licenses, Single Window activity selection, foreign ownership or local partnership setup."}
@@ -339,12 +339,12 @@ export default function CompanyProfilePage() {
                           <FileCheck2 size={18} />
                         </div>
                         <div>
-                          <h4 className="font-bold text-neutral-900 text-xs">
+                          <h4 className="font-bold text-neutral-900 text-sm">
                             {isAr
                               ? "مكاتب تعقيب المعاملات (PRO)"
                               : "Government Relations & Document Clearing"}
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-5 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "تخليص معاملات وزارة التجارة والصناعة، وزارة العمل، ووزارة الداخلية (قيد المنشأة، التأشيرات، الإقامات، نقل الكفالة)."
                               : "Clearing transactions across MOCI, Ministry of Labour, and MOI (Establishment cards, visas, residencies, sponsorship transfers)."}
@@ -354,7 +354,7 @@ export default function CompanyProfilePage() {
                     </div>
                   </div>
 
-                  <div className="flex justify-between items-center text-[11px] text-neutral-400 border-t pt-2.5">
+                  <div className="flex justify-between items-center text-xs text-neutral-400 border-t pt-2.5">
                     <span>
                       {isAr
                         ? "ترانس ميشنز للتجارة والخدمات"
@@ -376,7 +376,7 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs sm:text-[13px] mb-1">
                       <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
                       <span>
                         {isAr ? "الترجمة والطباعة" : "Translation & Printing"}
@@ -394,10 +394,10 @@ export default function CompanyProfilePage() {
                           <Languages size={18} />
                         </div>
                         <div>
-                          <h4 className="font-bold text-neutral-900 text-xs">
+                          <h4 className="font-bold text-neutral-900 text-sm">
                             {isAr ? "خدمات الترجمة" : "Translation Services"}
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-5 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "ترجمة قانونية وتجارية ومعتمدة للعقود، السجلات التجارية، المستندات الرسمية، والميزانيات باللغتين العربية والإنجليزية."
                               : "Legal, commercial, and certified translation for contracts, CR documents, official papers, and financial statements."}
@@ -410,12 +410,12 @@ export default function CompanyProfilePage() {
                           <FileText size={18} />
                         </div>
                         <div>
-                          <h4 className="font-bold text-neutral-900 text-xs">
+                          <h4 className="font-bold text-neutral-900 text-sm">
                             {isAr
                               ? "الطباعة باستخدام الحاسب الآلي"
                               : "Printing by Computer"}
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-5 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "تجهيز وطباعة ملفات الشركات، المناقصات الحكومية (أشغال وغيرها)، والخطابات الرسمية بأعلى جودة."
                               : "Preparing and printing corporate files, government tender submissions, and official business letters."}
@@ -425,7 +425,7 @@ export default function CompanyProfilePage() {
                     </div>
                   </div>
 
-                  <div className="flex justify-between items-center text-[11px] text-neutral-400 border-t pt-2.5">
+                  <div className="flex justify-between items-center text-xs text-neutral-400 border-t pt-2.5">
                     <span>
                       {isAr
                         ? "ترانس ميشنز للتجارة والخدمات"
@@ -447,7 +447,7 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs sm:text-[13px] mb-1">
                       <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
                       <span>{isAr ? "الحلول الرقمية" : "Digital Solutions"}</span>
                     </div>
@@ -463,12 +463,12 @@ export default function CompanyProfilePage() {
                           <Laptop size={18} />
                         </div>
                         <div>
-                          <h4 className="font-bold text-neutral-900 text-xs">
+                          <h4 className="font-bold text-neutral-900 text-sm">
                             {isAr
                               ? "صيانة برمجيات وتصميم صفحات المواقع"
                               : "Maintenance of Web Pages Software & Design"}
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-5 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "تطوير وصيانة مواقع الشركات الاحترافية ثنائية اللغة (عربي/إنجليزي)، لوحات التحكم، وحلول الأتمتة والـ IT Solutions."
                               : "Bilingual corporate websites, custom dashboards, automation, software maintenance, and enterprise IT solutions."}
@@ -481,12 +481,12 @@ export default function CompanyProfilePage() {
                           <ShoppingCart size={18} />
                         </div>
                         <div>
-                          <h4 className="font-bold text-neutral-900 text-xs">
+                          <h4 className="font-bold text-neutral-900 text-sm">
                             {isAr
                               ? "تصميم المتاجر الإلكترونية والـ SEO"
                               : "E-Commerce Stores & SEO"}
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-5 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "إنشاء متاجر إلكترونية سريعة متجاوبة مع الهواتف، مربوطة ببوابات الدفع ومهيأة للظهور في نتائج بحث جوجل."
                               : "Fast mobile-responsive online stores integrated with payment gateways and optimized for Google search rankings."}
@@ -496,7 +496,7 @@ export default function CompanyProfilePage() {
                     </div>
                   </div>
 
-                  <div className="flex justify-between items-center text-[11px] text-neutral-400 border-t pt-2.5">
+                  <div className="flex justify-between items-center text-xs text-neutral-400 border-t pt-2.5">
                     <span>
                       {isAr
                         ? "ترانس ميشنز للتجارة والخدمات"
@@ -511,7 +511,7 @@ export default function CompanyProfilePage() {
               <Page dir={dir}>
                 <div className="p-6 flex flex-col justify-between h-full">
                   <div>
-                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs sm:text-[13px] mb-1">
                       <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
                       <span>
                         {isAr ? "الأنشطة التجارية" : "Commercial Activities"}
@@ -532,15 +532,15 @@ export default function CompanyProfilePage() {
                           className="w-20 h-20 rounded-lg object-cover shrink-0 border border-neutral-200"
                         />
                         <div className="flex-1 min-w-0">
-                          <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
-                            <Cpu size={14} className="text-purple-600" />
+                          <h4 className="font-bold text-neutral-900 text-sm flex items-center gap-1">
+                            <Cpu size={15} className="text-purple-600" />
                             <span>
                               {isAr
                                 ? "أجهزة الكمبيوتر والطابعات"
                                 : "Computers & Printers"}
                             </span>
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-4 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "البيع بالتجزئة لأجهزة الكمبيوتر والإكسسوارات والطابعات والحبر."
                               : "Retail sale of computers, accessories, printers, and ink."}
@@ -556,9 +556,9 @@ export default function CompanyProfilePage() {
                           className="w-20 h-20 rounded-lg object-cover shrink-0 border border-neutral-200"
                         />
                         <div className="flex-1 min-w-0">
-                          <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
+                          <h4 className="font-bold text-neutral-900 text-sm flex items-center gap-1">
                             <FlaskConical
-                              size={14}
+                              size={15}
                               className="text-teal-600"
                             />
                             <span>
@@ -567,7 +567,7 @@ export default function CompanyProfilePage() {
                                 : "Lab & Educational Tools"}
                             </span>
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-4 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "توريد وبيع الأدوات المعملية والتعليمية للمدارس والمختبرات."
                               : "Retail sale of laboratory and educational tools."}
@@ -583,15 +583,15 @@ export default function CompanyProfilePage() {
                           className="w-20 h-20 rounded-lg object-cover shrink-0 border border-neutral-200"
                         />
                         <div className="flex-1 min-w-0">
-                          <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
-                            <Shirt size={14} className="text-rose-600" />
+                          <h4 className="font-bold text-neutral-900 text-sm flex items-center gap-1">
+                            <Shirt size={15} className="text-rose-600" />
                             <span>
                               {isAr
                                 ? "ملابس جاهزة للأطفال"
                                 : "Children's Clothing"}
                             </span>
                           </h4>
-                          <p className="text-[11px] text-neutral-600 leading-4 mt-1">
+                          <p className="text-xs sm:text-[13px] text-neutral-600 leading-5 mt-1">
                             {isAr
                               ? "البيع بالتجزئة للملابس الجاهزة للأطفال بخامات عالية الجودة."
                               : "Retail sale of ready-made clothing for children."}
@@ -601,7 +601,7 @@ export default function CompanyProfilePage() {
                     </div>
                   </div>
 
-                  <div className="flex justify-between items-center text-[11px] text-neutral-400 border-t pt-2.5">
+                  <div className="flex justify-between items-center text-xs text-neutral-400 border-t pt-2.5">
                     <span>
                       {isAr
                         ? "ترانس ميشنز للتجارة والخدمات"
@@ -623,7 +623,7 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs sm:text-[13px] mb-1">
                       <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
                       <span>
                         {isAr ? "لماذا ترانس ميشنز؟" : "Why Choose Us?"}
@@ -635,9 +635,9 @@ export default function CompanyProfilePage() {
                         : "One Partner Saving You Time & Effort"}
                     </h3>
 
-                    <ul className="space-y-3 text-xs text-neutral-700">
+                    <ul className="space-y-3 text-sm text-neutral-700 leading-6">
                       <li className="flex items-start gap-2.5">
-                        <span className="w-5 h-5 rounded-full bg-emerald-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                           1
                         </span>
                         <span>
@@ -650,7 +650,7 @@ export default function CompanyProfilePage() {
                         </span>
                       </li>
                       <li className="flex items-start gap-2.5">
-                        <span className="w-5 h-5 rounded-full bg-emerald-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                           2
                         </span>
                         <span>
@@ -663,7 +663,7 @@ export default function CompanyProfilePage() {
                         </span>
                       </li>
                       <li className="flex items-start gap-2.5">
-                        <span className="w-5 h-5 rounded-full bg-emerald-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                           3
                         </span>
                         <span>
@@ -676,7 +676,7 @@ export default function CompanyProfilePage() {
                         </span>
                       </li>
                       <li className="flex items-start gap-2.5">
-                        <span className="w-5 h-5 rounded-full bg-emerald-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                           4
                         </span>
                         <span>
@@ -691,7 +691,7 @@ export default function CompanyProfilePage() {
                     </ul>
                   </div>
 
-                  <div className="flex justify-between items-center text-[11px] text-neutral-400 border-t pt-2.5">
+                  <div className="flex justify-between items-center text-xs text-neutral-400 border-t pt-2.5">
                     <span>
                       {isAr
                         ? "ترانس ميشنز للتجارة والخدمات"
@@ -714,16 +714,16 @@ export default function CompanyProfilePage() {
                           className="w-full h-full object-contain"
                         />
                       </div>
-                      <h3 className="text-xl font-extrabold text-emerald-400 mb-1">
+                      <h3 className="text-2xl font-extrabold text-emerald-400 mb-1">
                         {isAr ? "لنبدأ العمل معاً" : "Let's Work Together"}
                       </h3>
                     </div>
 
-                    <div className="space-y-2 my-auto text-xs">
-                      <div className="flex items-center gap-3 bg-neutral-800/80 p-2.5 rounded-lg border border-neutral-700">
+                    <div className="space-y-2.5 my-auto text-sm">
+                      <div className="flex items-center gap-3 bg-neutral-800/80 p-3 rounded-lg border border-neutral-700">
                         <MapPin
                           className="text-emerald-400 shrink-0"
-                          size={16}
+                          size={18}
                         />
                         <span>
                           {isAr
@@ -733,11 +733,11 @@ export default function CompanyProfilePage() {
                       </div>
                       <a
                         href="tel:+97450080984"
-                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-2.5 rounded-lg border border-neutral-700 transition"
+                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-3 rounded-lg border border-neutral-700 transition"
                       >
                         <Phone
                           className="text-emerald-400 shrink-0"
-                          size={16}
+                          size={18}
                         />
                         <span dir="ltr">+974 5008 0984</span>
                       </a>
@@ -745,37 +745,37 @@ export default function CompanyProfilePage() {
                         href="https://wa.me/97431230084"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-2.5 rounded-lg border border-neutral-700 transition"
+                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-3 rounded-lg border border-neutral-700 transition"
                       >
                         <MessageCircle
                           className="text-emerald-400 shrink-0"
-                          size={16}
+                          size={18}
                         />
                         <span dir="ltr">+974 3123 0084 (WhatsApp)</span>
                       </a>
                       <a
                         href="mailto:transmissions.qatar@gmail.com"
-                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-2.5 rounded-lg border border-neutral-700 transition"
+                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-3 rounded-lg border border-neutral-700 transition"
                       >
                         <Mail
                           className="text-emerald-400 shrink-0"
-                          size={16}
+                          size={18}
                         />
                         <span>transmissions.qatar@gmail.com</span>
                       </a>
                       <a
                         href="https://www.transmissions.qa"
-                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-2.5 rounded-lg border border-neutral-700 transition"
+                        className="flex items-center gap-3 bg-neutral-800/80 hover:bg-neutral-700/80 p-3 rounded-lg border border-neutral-700 transition"
                       >
                         <Globe
                           className="text-emerald-400 shrink-0"
-                          size={16}
+                          size={18}
                         />
                         <span>https://www.transmissions.qa</span>
                       </a>
                     </div>
 
-                    <div className="text-center text-[11px] text-neutral-400 border-t border-neutral-700 pt-2.5">
+                    <div className="text-center text-xs text-neutral-400 border-t border-neutral-700 pt-2.5">
                       {isAr
                         ? "© 2026 شركة ترانس ميشنز للتجارة والخدمات ذ.م.م"
                         : "© 2026 Trans Missions Trading & Services W.L.L"}
@@ -792,13 +792,13 @@ export default function CompanyProfilePage() {
           <button
             onClick={prevPage}
             disabled={currentPage === 0}
-            className="flex items-center gap-1 text-xs sm:text-sm hover:text-emerald-400 disabled:opacity-30 cursor-pointer transition"
+            className="flex items-center gap-1 text-sm hover:text-emerald-400 disabled:opacity-30 cursor-pointer transition"
           >
             {isAr ? <ChevronRight size={18} /> : <ChevronLeft size={18} />}
             <span>{isAr ? "السابق" : "Prev"}</span>
           </button>
 
-          <span className="text-xs text-neutral-300 font-medium">
+          <span className="text-sm text-neutral-300 font-medium">
             {isAr
               ? `صفحة ${currentPage + 1} من ${totalPages}`
               : `Page ${currentPage + 1} of ${totalPages}`}
@@ -807,7 +807,7 @@ export default function CompanyProfilePage() {
           <button
             onClick={nextPage}
             disabled={currentPage >= totalPages - 1}
-            className="flex items-center gap-1 text-xs sm:text-sm hover:text-emerald-400 disabled:opacity-30 cursor-pointer transition"
+            className="flex items-center gap-1 text-sm hover:text-emerald-400 disabled:opacity-30 cursor-pointer transition"
           >
             <span>{isAr ? "التالي" : "Next"}</span>
             {isAr ? <ChevronLeft size={18} /> : <ChevronRight size={18} />}
