@@ -62,9 +62,12 @@ export default function CompanyProfilePage() {
       className="min-h-screen flex flex-col bg-neutral-950 text-white"
       dir={dir}
     >
-      <Header lang={lang} onToggleLang={toggleLang} />
+      {/* الهيدر الرئيسي (غير ثابت في صفحة البروفايل فقط لمنع التداخل) */}
+      <div className="[&>div]:!relative [&>div]:!top-auto">
+        <Header lang={lang} onToggleLang={toggleLang} />
+      </div>
 
-      <main className="flex-1 bg-gradient-to-br from-neutral-950 via-neutral-900 to-neutral-950 flex flex-col items-center justify-center py-8 px-4 select-none">
+      <main className="flex-1 bg-gradient-to-br from-neutral-950 via-neutral-900 to-neutral-950 flex flex-col items-center justify-start pt-10 pb-14 px-4 select-none">
         {/* شريط التحكم العلوي */}
         <div className="w-full max-w-5xl flex flex-wrap items-center justify-between gap-4 mb-6 text-white">
           <div className="flex items-center gap-3">
