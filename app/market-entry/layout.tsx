@@ -1,22 +1,12 @@
 import type { Metadata } from "next";
+import { siteKeywords } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title:
     "Qatar Market Entry & Company Formation Services | Transmissions Doha",
   description:
     "End-to-end Company Formation Services, Qatar Market Entry, PRO services, Free Zone (QFZ) vs Mainland (MOCI) advisory, and industrial supply chain support for technology, automotive, and manufacturing companies.",
-  keywords: [
-    "Company Formation Services",
-    "Company Formation Qatar",
-    "Qatar Market Entry",
-    "Qatar Free Zone Company Setup",
-    "Mainland Company Formation Qatar",
-    "PRO Services Doha",
-    "Industrial Supply Chain Qatar",
-    "تأسيس شركات في قطر",
-    "خدمات تأسيس الشركات قطر",
-    "دخول السوق القطري",
-  ],
+  keywords: siteKeywords.marketEntry,
   alternates: {
     canonical: "https://www.transmissions.qa/market-entry",
   },
