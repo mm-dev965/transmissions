@@ -305,14 +305,9 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center justify-between mb-1">
-                      <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs">
-                        <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
-                        <span>{isAr ? "الأولوية 1" : "Priority 1"}</span>
-                      </div>
-                      <span className="text-[10px] bg-neutral-100 text-neutral-600 px-2 py-0.5 rounded font-mono">
-                        Code: 829903
-                      </span>
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                      <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
+                      <span>{isAr ? "خدماتنا الرئيسية" : "Core Services"}</span>
                     </div>
                     <h3 className="text-xl font-extrabold text-neutral-900 mb-3">
                       {isAr
@@ -381,13 +376,10 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center justify-between mb-1">
-                      <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs">
-                        <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
-                        <span>{isAr ? "الأولوية 2" : "Priority 2"}</span>
-                      </div>
-                      <span className="text-[10px] bg-neutral-100 text-neutral-600 px-2 py-0.5 rounded font-mono">
-                        Code: 829901 / 181172
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                      <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
+                      <span>
+                        {isAr ? "الترجمة والطباعة" : "Translation & Printing"}
                       </span>
                     </div>
                     <h3 className="text-xl font-extrabold text-neutral-900 mb-3">
@@ -403,9 +395,7 @@ export default function CompanyProfilePage() {
                         </div>
                         <div>
                           <h4 className="font-bold text-neutral-900 text-xs">
-                            {isAr
-                              ? "خدمات الترجمة (829901)"
-                              : "Translation Services (829901)"}
+                            {isAr ? "خدمات الترجمة" : "Translation Services"}
                           </h4>
                           <p className="text-[11px] text-neutral-600 leading-5 mt-1">
                             {isAr
@@ -422,8 +412,8 @@ export default function CompanyProfilePage() {
                         <div>
                           <h4 className="font-bold text-neutral-900 text-xs">
                             {isAr
-                              ? "الطباعة باستخدام الحاسب الآلي (181172)"
-                              : "Printing by Computer (181172)"}
+                              ? "الطباعة باستخدام الحاسب الآلي"
+                              : "Printing by Computer"}
                           </h4>
                           <p className="text-[11px] text-neutral-600 leading-5 mt-1">
                             {isAr
@@ -457,14 +447,9 @@ export default function CompanyProfilePage() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="flex items-center justify-between mb-1">
-                      <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs">
-                        <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
-                        <span>{isAr ? "الأولوية 3" : "Priority 3"}</span>
-                      </div>
-                      <span className="text-[10px] bg-neutral-100 text-neutral-600 px-2 py-0.5 rounded font-mono">
-                        Code: 620103
-                      </span>
+                    <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                      <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
+                      <span>{isAr ? "الحلول الرقمية" : "Digital Solutions"}</span>
                     </div>
                     <h3 className="text-xl font-extrabold text-neutral-900 mb-3">
                       {isAr
@@ -480,7 +465,7 @@ export default function CompanyProfilePage() {
                         <div>
                           <h4 className="font-bold text-neutral-900 text-xs">
                             {isAr
-                              ? "صيانة برمجيات وتصميم صفحات المواقع (620103)"
+                              ? "صيانة برمجيات وتصميم صفحات المواقع"
                               : "Maintenance of Web Pages Software & Design"}
                           </h4>
                           <p className="text-[11px] text-neutral-600 leading-5 mt-1">
@@ -529,9 +514,7 @@ export default function CompanyProfilePage() {
                     <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
                       <span className="w-6 h-0.5 bg-emerald-500 inline-block"></span>
                       <span>
-                        {isAr
-                          ? "أنشطة السجل التجاري الأخرى"
-                          : "Other CR Activities"}
+                        {isAr ? "الأنشطة التجارية" : "Commercial Activities"}
                       </span>
                     </div>
                     <h3 className="text-xl font-extrabold text-neutral-900 mb-3">
@@ -549,19 +532,14 @@ export default function CompanyProfilePage() {
                           className="w-20 h-20 rounded-lg object-cover shrink-0 border border-neutral-200"
                         />
                         <div className="flex-1 min-w-0">
-                          <div className="flex items-center justify-between gap-1">
-                            <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
-                              <Cpu size={14} className="text-purple-600" />
-                              <span>
-                                {isAr
-                                  ? "أجهزة الكمبيوتر والطابعات"
-                                  : "Computers & Printers"}
-                              </span>
-                            </h4>
-                            <span className="text-[10px] font-mono text-neutral-500">
-                              474110
+                          <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
+                            <Cpu size={14} className="text-purple-600" />
+                            <span>
+                              {isAr
+                                ? "أجهزة الكمبيوتر والطابعات"
+                                : "Computers & Printers"}
                             </span>
-                          </div>
+                          </h4>
                           <p className="text-[11px] text-neutral-600 leading-4 mt-1">
                             {isAr
                               ? "البيع بالتجزئة لأجهزة الكمبيوتر والإكسسوارات والطابعات والحبر."
@@ -578,22 +556,17 @@ export default function CompanyProfilePage() {
                           className="w-20 h-20 rounded-lg object-cover shrink-0 border border-neutral-200"
                         />
                         <div className="flex-1 min-w-0">
-                          <div className="flex items-center justify-between gap-1">
-                            <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
-                              <FlaskConical
-                                size={14}
-                                className="text-teal-600"
-                              />
-                              <span>
-                                {isAr
-                                  ? "أدوات معملية وتعليمية"
-                                  : "Lab & Educational Tools"}
-                              </span>
-                            </h4>
-                            <span className="text-[10px] font-mono text-neutral-500">
-                              477328
+                          <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
+                            <FlaskConical
+                              size={14}
+                              className="text-teal-600"
+                            />
+                            <span>
+                              {isAr
+                                ? "أدوات معملية وتعليمية"
+                                : "Lab & Educational Tools"}
                             </span>
-                          </div>
+                          </h4>
                           <p className="text-[11px] text-neutral-600 leading-4 mt-1">
                             {isAr
                               ? "توريد وبيع الأدوات المعملية والتعليمية للمدارس والمختبرات."
@@ -610,19 +583,14 @@ export default function CompanyProfilePage() {
                           className="w-20 h-20 rounded-lg object-cover shrink-0 border border-neutral-200"
                         />
                         <div className="flex-1 min-w-0">
-                          <div className="flex items-center justify-between gap-1">
-                            <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
-                              <Shirt size={14} className="text-rose-600" />
-                              <span>
-                                {isAr
-                                  ? "ملابس جاهزة للأطفال"
-                                  : "Children's Clothing"}
-                              </span>
-                            </h4>
-                            <span className="text-[10px] font-mono text-neutral-500">
-                              477113
+                          <h4 className="font-bold text-neutral-900 text-xs flex items-center gap-1">
+                            <Shirt size={14} className="text-rose-600" />
+                            <span>
+                              {isAr
+                                ? "ملابس جاهزة للأطفال"
+                                : "Children's Clothing"}
                             </span>
-                          </div>
+                          </h4>
                           <p className="text-[11px] text-neutral-600 leading-4 mt-1">
                             {isAr
                               ? "البيع بالتجزئة للملابس الجاهزة للأطفال بخامات عالية الجودة."
