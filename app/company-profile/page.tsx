@@ -461,7 +461,7 @@ export default function CompanyProfilePage() {
                 </div>
 
                 <div className="text-center text-[11px] text-neutral-400 border-t border-neutral-700 pt-3">
-                  © {new Date().getFullYear()} شركة ترانس ميشنز للتجارة والخدمات
+                  © 2026 شركة ترانس ميشنز للتجارة والخدمات
                   ذ.م.م
                 </div>
               </div>
