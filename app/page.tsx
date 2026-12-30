@@ -110,12 +110,13 @@ export default function Home() {
         "مقبولة لدى كافة السفارات والوزارات والجهات القضائية في قطر.",
         "توثيق وختم المستندات الرسمية بدقة وسرعة."
       ],
-      s3Title: "دعم تكنولوجيا المعلومات",
-      s3Desc: "توفير حلول ودعم تكنولوجيا المعلومات وتجهيز البنية التحتية التقنية للمكاتب والشركات.",
+      s3Title: "تصميم المواقع ودعم تكنولوجيا المعلومات",
+      s3Desc: "تصميم وتطوير المواقع والمتاجر الإلكترونية، توفير حلول ودعم تكنولوجيا المعلومات (IT Solutions)، وتجهيز البنية التحتية التقنية للمكاتب والشركات.",
       s3Details: [
-        "صيانة برمجيات وتصميم صفحات المواقع الإلكترونية الاحترافية للشركات.",
+        "تصميم وتطوير المواقع والمتاجر الإلكترونية الاحترافية للشركات.",
+        "صيانة البرمجيات ودعم حلول تكنولوجيا المعلومات (IT Solutions).",
         "تجهيز البنية التحتية للشبكات وأجهزة الكمبيوتر واللابتوب.",
-        "توريد إكسسوارات وأنظمة حماية الشركات.",
+        "توريد إكسسوارات وأنظمة حماية الشركات والطابعات والأحبار.",
         "دعم فني متكامل وصيانة دورية."
       ],
       webOfferBtn: "اكتشف صفحة تصميم المواقع وعرض التأسيس",
@@ -223,13 +224,14 @@ export default function Home() {
         "Fast document attestation."
       ],
 
-      s3Title: "IT Support & Networks",
-      s3Desc: "Delivering IT support solutions and setting up technical infrastructure for modern offices and enterprises.",
+      s3Title: "Web Design & IT Support",
+      s3Desc: "Bespoke website & e-commerce development, IT solutions & support, and technical infrastructure setup for offices and businesses.",
       s3Details: [
-        "Maintenance of web pages software and professional website design.",
-        "Network infrastructure and hardware setup.",
-        "Corporate accessories and IT supplies.",
-        "Comprehensive technical support."
+        "Professional corporate website and e-commerce store design.",
+        "Software maintenance and comprehensive IT solutions.",
+        "Network infrastructure, computers, and laptop setup.",
+        "Supply of office accessories, security systems, printers, and ink.",
+        "Integrated technical support and periodic maintenance."
       ],
       webOfferBtn: "Explore Web Design & Setup Offer",
 
