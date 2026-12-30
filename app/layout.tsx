@@ -1,6 +1,7 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { siteKeywords } from "@/lib/seo";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -21,47 +22,7 @@ export const metadata: Metadata = {
   },
   description:
     "شركة ترانس ميشنز للتجارة والخدمات: شريكك المتكامل لتأسيس الشركات، استخراج ترخيص تجاري، إجراءات السجل التجاري، الترجمة المعتمدة، وتخليص المعاملات الحكومية في قطر.",
-  keywords: [
-    "تأسيس شركات في قطر",
-    "تأسيس شركة في قطر",
-    "انشاء شركة في قطر",
-    "ترخيص تجاري بقطر",
-    "ترخيص تجاري في قطر",
-    "استخراج رخصة تجارية في قطر",
-    "اجراءات السجل التجاري في قطر",
-    "تأسيس الأعمال في قطر",
-    "بدء مشروع في قطر",
-    "كيف ابدأ مشروع في قطر",
-    "بيزنس جديد في قطر",
-    "ريادة الأعمال في قطر",
-    "ممارسة نشاط في قطر",
-    "ممارسة نشاط التجارة في قطر",
-    "ترجمة معتمدة",
-    "تخليص معاملات حكومية قطر",
-    "خدمات تجارية قطر",
-    "علاقات عامة قطر",
-    "فتح شركة في قطر",
-    "ترانس ميشنز قطر",
-    "Business setup in Qatar",
-    "Setup companies in Qatar",
-    "Launch Business in Qatar",
-    "Start Ups in Qatar",
-    "Commercial license in Qatar",
-    "Government Services in Qatar",
-    "GOV Services in Qatar",
-    "PRO services Qatar",
-    "Corporate services Qatar",
-    "Management Services in Qatar",
-    "Business Solutions",
-    "Public Relations Services in Qatar",
-    "Business Activities advisor in Qatar",
-    "Admin Services in Qatar",
-    "Market Awareness in Qatar",
-    "Business Agent",
-    "Business Support",
-    "Company registration Qatar",
-    "Trans Missions Trading And Services",
-  ],
+  keywords: siteKeywords.home,
   robots: {
     index: true,
     follow: true,
