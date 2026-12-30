@@ -41,6 +41,7 @@ export default function Header({
       startUpFormMenu: 'نموذج التأسيس (Start Up Form)',
       followUs: 'تابعنا:',
       magazine: 'المجلة',
+      profile: 'بروفايل',
       webDesign: 'تصميم المواقع',
       setupPackage: 'باقة التأسيس والموقع',
       workingHours: 'نعمل على مدار الساعة لخدمتكم في قطر',
@@ -60,6 +61,7 @@ export default function Header({
       startUpFormMenu: 'Start Up Form',
       followUs: 'Follow Us:',
       magazine: 'Magazine',
+      profile: 'Profile',
       webDesign: 'Web Design',
       setupPackage: 'Setup & Web Package',
       workingHours: 'Working around the clock for your business in Qatar',
@@ -286,6 +288,14 @@ export default function Header({
             >
               <span>📰</span>
               <span>{t.magazine}</span>
+            </Link>
+
+            <Link
+              href="/company-profile"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-neutral-800 hover:bg-neutral-700 border border-emerald-500/60 text-emerald-300 text-xs font-bold transition shadow-sm"
+            >
+              <span>📖</span>
+              <span>{t.profile}</span>
             </Link>
 
             <Link
